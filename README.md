@@ -17,6 +17,7 @@ first, then extracted with real parasitics, with the delta reported rather than 
 CORRECT, extracted with Calibre PEX and re-simulated.
 
 **198.5 ps** mean delay · **257.2 µW** · **815.8 µm²** · **PDP 64.3 fJ**
+
 Extraction adds 31.1 fF of switched capacitance per input transition: +21 % delay, +24 % power.
 
 ### [5T OTA — 0.18 µm CMOS](https://github.com/mkr7o7/5t-ota-tsmc180)
@@ -25,6 +26,7 @@ Single-stage five-transistor OTA, sized by square law from the PDK's own model-c
 than a generic table, then verified in BSIM3 across five test benches.
 
 **41.64 dB** gain · **21.95 MHz** UGBW · **68.6°** phase margin · **83.6 dB** CMRR · **80 µW**
+
 Meets 4 of 6 specs and derives the 44.4 dB process ceiling that makes the 45 dB target unreachable.
 
 ### [Wide-swing cascode current mirror — 0.18 µm CMOS](https://github.com/mkr7o7/wide-swing-cascode-current-mirror)
@@ -33,6 +35,7 @@ Sooch-bias cascode at 1 µA, benchmarked against the conventional cascode on ide
 devices, with the output resistance traced back to individual device conductances.
 
 **Vout,min 0.643 V → 0.116 V** · **650 MΩ → 19 MΩ** Rout · **+1.9 % → +6.6 %** transfer error
+
 Recovers a full threshold of headroom and explains the resistance gap as a gds penalty, not topology.
 
 ---
